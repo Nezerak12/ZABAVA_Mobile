@@ -1,0 +1,188 @@
+﻿#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/1tv.png" ,ВСЁ ТВ
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/1tv.png" ,Первый канал
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/rossia1.png" ,Россия 1
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/match.png" ,Матч!
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/ntv.png" ,НТВ
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/5kanal.png" ,Пятый канал
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/kultura.png" ,Россия К
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/rossia-24.png" ,Россия 24
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/karusel.png" ,Карусель
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/otr.png" ,ОТР
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/tvcentr.png" ,ТВ Центр
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/rentv.png" ,Рен ТВ
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/spas.png" ,Спас
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/sts.png" ,СТС
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/domashny.png" ,Домашний
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/tv3.png" ,ТВ3
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/piatnica.png" ,Пятница!
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/zvezda.png" ,Звезда
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/mir.png" ,МИР
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/tnt.png" ,ТНТ
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/muztv.png" ,Муз ТВ
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/che.png" ,Че!
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/yu.png" ,Ю
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/sts-love.png" ,СТС Love
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/solnce.png" ,Солнце
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/subbota.png" ,Суббота!
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/2x2.png" ,2x2
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/tnt4.png" ,ТНТ 4
+#EXTVLCOPT:http-user-agent="HlsWinkPlayer"
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/ru-tv.png" ,RU TV
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=hOW01zV71Uc2o-q1BephOA&e=2090445420&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/tnt-music.png" ,FON music
+https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=InTGPPP7-pbEGALgrV3OKw&e=2090445350&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/radost-moy.png" ,Радость Моя
+https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=wPYR81jjLW_xW_vnOhMSSQ&e=2093438838&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/izvestia.png" ,izвестия
+https://bl.rutube.ru/livestream/3c47861a8b4b51639e41be092053b966/index.m3u8?s=b6MisU7KEPGPptR2vf_iuA&e=2093438958&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/mir24.png" ,Мир 24
+https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=p5TQ4uHviQwT9pcx62Ye-A&e=2092608932&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/sreda.png" ,Среда
+https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=PUEYCRmKEUIBaOopyJz-qQ&e=2092608928&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/360ru.png" ,360RU
+https://bl.rutube.ru/livestream/07beff61e617797db550cc3a5f6ad92b/index.m3u8?s=bmRX6WkU5H41JGPDWXQnGA&e=2095946366&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/360-news.png" ,360RU Новости
+https://bl.rutube.ru/livestream/d14fcf59cb7d07a26c48ebc8c6565f44/index.m3u8?s=CzAgCwcYcRTReT_AwdUwqw&e=2095946436&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/rbk.png" ,РБК
+https://bl.rutube.ru/livestream/75957f55ed1e9b4e0ec00f8dd9594fcc/index.m3u8?s=twSnjbW-ZUA5p8V7M0l-EQ&e=2092608926&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/ohotnik-i-rubolov.png" ,Охотник и рыболов
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=oumRtChI-ggeiWCE7AfgPw&e=2092608913&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/animal-planet.png" ,Animal Planet
+https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=bFbXgZ2bxZlTGZxvrr0tbA&e=2093437388&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/discovery.png" ,Discovery Channel
+https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=haKdvDNTLlhUgkHfp9nzvA&e=2093437411&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/fon-tv.png" ,FON TV
+https://bl.rutube.ru/livestream/73a6a9716be23b7683fb61b94f52729f/index.m3u8?s=Y0Yctv2yC6S9r9LwDQKNZQ&e=2095947020&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/travel-channel.png" ,Travel Channel
+https://bl.rutube.ru/livestream/4196566bc9c3b7b854074ad1a9a2db36/index.m3u8?s=TEiZdjhWoAwal5y49lliIw&e=2093437343&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/national-geographic.png" ,National Geographic
+https://bl.rutube.ru/livestream/2619fc295c16585ef018041d88f14db0/index.m3u8?s=jIY4Y8UugJQC5RzHXlLYRg&e=2092307184&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/prodvizhenie.png" ,ПРОDВИЖЕНИЕ
+https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=UZoO6TLL2x6to-vE-VGQFQ&e=2093525799&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/nickelodeon.png" ,Nickelodeon
+https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=cZjls8kC__LdGdyjPpVwBA&e=2090488666&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/cartoon-network.png" ,Cartoon Network
+https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=5WuShK9cewSeSwKI0mSPdg&e=2090445275&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/tlc.png" ,TLC
+https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=raxjOT1yNOcAmoUpzas4Fw&e=2092306715&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/fox.png" ,FOX
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=DCK20QFXwJdKkcww9gHsDw&e=2093437286&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/foxlife.png" ,FOX life
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=e-hoDZm4qqoU9AsBLge52w&e=2093437295&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_dr.png" ,Record Dance Radio
+https://bl.rutube.ru/livestream/21675e5154442266a0c154f168a6b019/index.m3u8?s=uBYSHXT7A_JyOs_gAZyOVw&e=2092608950&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_sd90x.png" ,Record Супер Диско 90x
+https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=Y2-9Gj0vA9GjkUruEjoBJw&e=2092608949&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_bh.png" ,Record Big Hits
+https://bl.rutube.ru/livestream/c7b8a6f89c95f9d224d7811d4489d5f7/index.m3u8?s=zydtxNaIuaXu5zHOI8NfrQ&e=2092608949&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_mm.png" ,Record Megamix
+https://bl.rutube.ru/livestream/60b73481dcc9880850f22690142c8d17/index.m3u8?s=BV9Mjs27r57GRDKN_XlzGA&e=2092608950&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_rh.png" ,Record Russian Hits
+https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=35WPKrGsDQMScESAV_voaw&e=2092608950&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_rm.png" ,Record Russian Mix
+https://bl.rutube.ru/livestream/2f3e5c6a66617c063f12d8d5d49248c7/index.m3u8?s=miHDy6zSPerdAGK2BGkxdg&e=2092608951&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_gfm.png" ,Record Гоп FM
+https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=y56l0Pvkp-FuYVy2eWkBHQ&e=2092608950&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_r.png" ,Record Rock
+https://bl.rutube.ru/livestream/a1bad1d3fee40a92df8f3d8d3de16821/index.m3u8?s=725o2F922X3dziSXWHhHvQ&e=2092608949&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_d.png" ,Record Deep
+https://bl.rutube.ru/livestream/9249feec1c78e5414f68ecf40a6645d2/index.m3u8?s=HrATKXk8TwX_Q3Wc98afeA&e=2092608951&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_p.png" ,Record Phonk
+https://bl.rutube.ru/livestream/f972da70f03eee3d14fcff4113a8b6e4/index.m3u8?s=KfqMrhc_cGzvg0lnUIl4-Q&e=2092608951&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_dnb.png" ,Record Drum n Bass
+https://bl.rutube.ru/livestream/dc756dfadfdb320e9cec39b35def79e3/index.m3u8?s=gESDyZNtE5uY7y9WVTWSdA&e=2092608952&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_co.png" ,Record Chill-Out
+https://bl.rutube.ru/livestream/6ad623fe9b908f3823c47e77cd981cd4/index.m3u8?s=zF6lySgz4_7RYTjyiWe5Vw&e=2092608952&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_ch.png" ,Record Chill-House
+https://bl.rutube.ru/livestream/149b862a6f45faed8800e28c15066c21/index.m3u8?s=uu8NnXltBBdwiclbDKdCVA&e=2092608952&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_tbi.png" ,Record Techno by Innocence
+https://bl.rutube.ru/livestream/a385dcd78395ea7740d1aed28980fe6c/index.m3u8?s=nQLSa50WQiFncv5kLoCOoA&e=2092608952&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/record_t.png" ,Record Trance
+https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=BIkoGspocyOmmm99fn4rQw&e=2092608953&scheme=https
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/ntv_stil.png" ,НТВ Стиль
+https://cdn.ntv.ru/th_style/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/ntv_serial.png" ,НТВ Сериал
+https://cdn.ntv.ru/th_serial/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/ntv_pravo.png" ,НТВ Право
+https://cdn.ntv.ru/th_pravo/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/ntv_hit.png" ,НТВ Хит
+https://cdn.ntv.ru/th_hit/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/ntv_nr.png" ,НТВ Неизвестная Россия
+https://cdn.ntv.ru/unknown_russia/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/smotrim-10-lubov.png" ,Смотрим 100% Любовь
+https://stream.smotrim.ru/hls3/fasttv01/playlist_3.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/smotrim-10-muzhskoe.png" ,Смотрим 100% Мужское
+https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/smotrim-10-klassika.png" ,Смотрим 100% Классика
+https://stream.smotrim.ru/hls3/fasttv03/playlist_3.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/smotrim-10-prazdnik.png" ,Смотрим 100% Праздник
+https://stream.smotrim.ru/hls3/fasttv04/playlist_3.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/smotrim-10-detskoe.png" ,Смотрим 100% Детское
+https://stream.smotrim.ru/hls3/fasttv05/playlist_3.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/smotrim-10-fakty.png" ,Смотрим 100% Факты
+https://stream.smotrim.ru/hls3/fasttv06/playlist_3.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/smotrim-10-gorkogo.png" ,Смотрим 100% Горького
+https://stream.smotrim.ru/hls3/fasttv07/playlist_3.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/smotrim-10-tokshow.png" ,Смотрим 100% Ток-Шоу
+https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Nezerak12/ZABAVA_Mobile/main/icons/smotrim-10-kodnomu.png" ,Смотрим 100% К Одному
+https://stream.smotrim.ru/hls3/fasttv08/playlist_3.m3u8
+#EXTINF:-1 ,Смотрим Честный Детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
