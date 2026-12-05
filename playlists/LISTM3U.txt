@@ -1,0 +1,6 @@
+Гибрид;ZABAVA_ALL
+Москва;ZABAVA_MOSCOW
+Санкт Петербург;ZABAVA_SPB
+Краснодар (Краснодарский край);ZABAVA_KRD
+Сочи;ZABAVA_SOCHI
+Ростов-на-дону (Ростовская Область);ZABAVA_RND
